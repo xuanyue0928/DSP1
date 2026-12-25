@@ -1,0 +1,81 @@
+asset_id,asset_name,asset_type,service_id,asset_environment,asset_criticality,asset_location,asset_status,asset_commissioned_date
+AST-0001,Server 1,server,SVC-001,development,high,Cyberjaya,active,2018-11-24
+AST-0002,Database Server 2,database_server,SVC-003,development,high,Kuala Lumpur,active,2019-09-20
+AST-0003,Server 3,server,SVC-018,production,medium,Cloud,active,2022-05-26
+AST-0004,Server 4,server,SVC-006,development,high,Putrajaya,active,2020-02-03
+AST-0005,Storage System 5,storage_system,SVC-004,staging,low,Putrajaya,active,2023-08-18
+AST-0006,Server 6,server,SVC-013,production,medium,Putrajaya,active,2023-02-02
+AST-0007,Virtual Machine 7,virtual_machine,SVC-010,production,low,Kuala Lumpur,active,2021-11-27
+AST-0008,Network Device 8,network_device,SVC-006,staging,high,Putrajaya,active,2023-11-03
+AST-0009,Database Server 9,database_server,SVC-006,development,medium,Cyberjaya,active,2020-11-23
+AST-0010,Database Server 10,database_server,SVC-008,development,high,Kuala Lumpur,active,2018-06-13
+AST-0011,Network Device 11,network_device,SVC-003,production,low,Putrajaya,active,2021-07-21
+AST-0012,Storage System 12,storage_system,SVC-005,staging,critical,Putrajaya,active,2021-10-13
+AST-0013,Network Device 13,network_device,SVC-008,production,medium,Kuala Lumpur,active,2018-03-21
+AST-0014,Virtual Machine 14,virtual_machine,SVC-014,development,critical,Cloud,active,2021-09-09
+AST-0015,Database Server 15,database_server,SVC-001,development,medium,Putrajaya,active,2020-02-10
+AST-0016,Storage System 16,storage_system,SVC-006,staging,critical,Putrajaya,inactive,2019-09-04
+AST-0017,Network Device 17,network_device,SVC-017,development,high,Putrajaya,active,2022-09-01
+AST-0018,Database Server 18,database_server,SVC-011,staging,critical,Putrajaya,active,2020-04-02
+AST-0019,Virtual Machine 19,virtual_machine,SVC-019,production,critical,Cloud,active,2022-03-05
+AST-0020,Storage System 20,storage_system,SVC-018,production,high,Cloud,inactive,2022-12-23
+AST-0021,Virtual Machine 21,virtual_machine,SVC-010,staging,low,Putrajaya,active,2022-08-04
+AST-0022,Virtual Machine 22,virtual_machine,SVC-008,production,high,Cyberjaya,active,2018-02-23
+AST-0023,Server 23,server,SVC-008,production,low,Putrajaya,active,2019-05-22
+AST-0024,Storage System 24,storage_system,SVC-007,development,critical,Cloud,active,2021-07-07
+AST-0025,Server 25,server,SVC-004,development,high,Cloud,active,2023-01-22
+AST-0026,Server 26,server,SVC-002,staging,medium,Kuala Lumpur,active,2019-09-15
+AST-0027,Virtual Machine 27,virtual_machine,SVC-014,production,high,Cyberjaya,active,2018-08-26
+AST-0028,Database Server 28,database_server,SVC-004,production,medium,Kuala Lumpur,inactive,2019-03-14
+AST-0029,Storage System 29,storage_system,SVC-016,production,low,Kuala Lumpur,active,2018-07-09
+AST-0030,Storage System 30,storage_system,SVC-010,staging,medium,Cloud,active,2020-04-02
+AST-0031,Database Server 31,database_server,SVC-018,production,medium,Kuala Lumpur,active,2021-09-28
+AST-0032,Database Server 32,database_server,SVC-006,production,low,Kuala Lumpur,active,2018-10-03
+AST-0033,Virtual Machine 33,virtual_machine,SVC-013,production,low,Cyberjaya,active,2018-10-03
+AST-0034,Storage System 34,storage_system,SVC-019,development,medium,Putrajaya,active,2023-06-08
+AST-0035,Network Device 35,network_device,SVC-013,production,medium,Putrajaya,active,2018-01-15
+AST-0036,Database Server 36,database_server,SVC-019,production,critical,Cyberjaya,active,2019-06-03
+AST-0037,Virtual Machine 37,virtual_machine,SVC-012,staging,high,Putrajaya,active,2023-09-01
+AST-0038,Database Server 38,database_server,SVC-010,development,critical,Cyberjaya,active,2018-12-18
+AST-0039,Virtual Machine 39,virtual_machine,SVC-009,staging,medium,Putrajaya,active,2023-05-17
+AST-0040,Storage System 40,storage_system,SVC-009,production,critical,Cloud,active,2018-01-11
+AST-0041,Virtual Machine 41,virtual_machine,SVC-009,production,medium,Cloud,active,2018-02-23
+AST-0042,Virtual Machine 42,virtual_machine,SVC-018,production,low,Cyberjaya,active,2018-05-12
+AST-0043,Server 43,server,SVC-012,production,medium,Kuala Lumpur,active,2022-07-20
+AST-0044,Virtual Machine 44,virtual_machine,SVC-008,production,low,Cyberjaya,active,2018-03-24
+AST-0045,Network Device 45,network_device,SVC-014,development,low,Cyberjaya,active,2023-02-13
+AST-0046,Server 46,server,SVC-016,production,high,Cloud,active,2019-04-01
+AST-0047,Virtual Machine 47,virtual_machine,SVC-013,staging,high,Kuala Lumpur,inactive,2020-06-21
+AST-0048,Database Server 48,database_server,SVC-013,development,low,Putrajaya,active,2018-05-06
+AST-0049,Database Server 49,database_server,SVC-009,production,critical,Cloud,active,2020-07-20
+AST-0050,Database Server 50,database_server,SVC-004,staging,low,Cyberjaya,active,2023-07-01
+AST-0051,Database Server 51,database_server,SVC-018,development,medium,Cyberjaya,active,2018-11-11
+AST-0052,Database Server 52,database_server,SVC-011,development,low,Putrajaya,active,2023-07-11
+AST-0053,Storage System 53,storage_system,SVC-010,development,critical,Cloud,active,2021-11-24
+AST-0054,Virtual Machine 54,virtual_machine,SVC-020,development,high,Kuala Lumpur,active,2019-07-26
+AST-0055,Database Server 55,database_server,SVC-020,development,high,Cloud,active,2019-09-16
+AST-0056,Virtual Machine 56,virtual_machine,SVC-003,staging,medium,Putrajaya,active,2019-11-10
+AST-0057,Virtual Machine 57,virtual_machine,SVC-007,production,critical,Cyberjaya,inactive,2022-02-15
+AST-0058,Storage System 58,storage_system,SVC-019,production,medium,Cloud,active,2019-03-21
+AST-0059,Server 59,server,SVC-004,staging,high,Cloud,active,2019-02-15
+AST-0060,Virtual Machine 60,virtual_machine,SVC-015,development,medium,Putrajaya,inactive,2021-10-27
+AST-0061,Database Server 61,database_server,SVC-014,development,high,Cyberjaya,active,2021-08-09
+AST-0062,Virtual Machine 62,virtual_machine,SVC-009,development,medium,Cyberjaya,active,2018-12-10
+AST-0063,Virtual Machine 63,virtual_machine,SVC-009,staging,high,Kuala Lumpur,active,2019-07-23
+AST-0064,Virtual Machine 64,virtual_machine,SVC-007,production,high,Putrajaya,active,2021-01-07
+AST-0065,Storage System 65,storage_system,SVC-013,development,low,Kuala Lumpur,active,2022-07-16
+AST-0066,Server 66,server,SVC-012,staging,medium,Cloud,active,2023-09-26
+AST-0067,Database Server 67,database_server,SVC-008,staging,high,Cloud,active,2021-06-22
+AST-0068,Storage System 68,storage_system,SVC-006,staging,low,Kuala Lumpur,active,2022-10-22
+AST-0069,Server 69,server,SVC-003,development,high,Cloud,active,2020-07-11
+AST-0070,Virtual Machine 70,virtual_machine,SVC-015,staging,high,Cloud,active,2021-05-27
+AST-0071,Server 71,server,SVC-016,production,medium,Kuala Lumpur,inactive,2020-04-21
+AST-0072,Server 72,server,SVC-002,production,low,Cyberjaya,active,2022-03-08
+AST-0073,Virtual Machine 73,virtual_machine,SVC-016,development,critical,Cyberjaya,active,2020-06-06
+AST-0074,Database Server 74,database_server,SVC-020,development,medium,Cyberjaya,inactive,2018-10-01
+AST-0075,Network Device 75,network_device,SVC-019,development,low,Cloud,active,2023-04-03
+AST-0076,Database Server 76,database_server,SVC-008,production,medium,Putrajaya,active,2022-02-26
+AST-0077,Database Server 77,database_server,SVC-002,staging,medium,Putrajaya,active,2023-06-01
+AST-0078,Storage System 78,storage_system,SVC-016,production,high,Putrajaya,active,2021-12-05
+AST-0079,Storage System 79,storage_system,SVC-006,development,medium,Putrajaya,active,2022-08-15
+AST-0080,Storage System 80,storage_system,SVC-019,staging,high,Cyberjaya,active,2018-05-15

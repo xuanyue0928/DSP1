@@ -1,0 +1,21 @@
+service_id,service_name,service_owner,service_criticality,business_unit
+SVC-001,Employee Portal,Application Team,medium,Talent Development
+SVC-002,Payroll System,Data Team,medium,Finance
+SVC-003,HR Information System,IT Operations,high,Finance
+SVC-004,Talent Development Portal,Application Team,high,Finance
+SVC-005,Document Management System,Infrastructure Team,high,Talent Development
+SVC-006,Email Service,Infrastructure Team,medium,Talent Development
+SVC-007,VPN Service,Application Team,critical,Digital Services
+SVC-008,Identity Access Management,Security Team,medium,Human Capital
+SVC-009,Business Intelligence Platform,Security Team,medium,Digital Services
+SVC-010,Cloud Storage Service,Security Team,medium,Corporate Services
+SVC-011,Network Monitoring Service,Infrastructure Team,high,Human Capital
+SVC-012,Backup Service,Infrastructure Team,medium,Finance
+SVC-013,Customer Relationship Management,Security Team,medium,Finance
+SVC-014,Learning Management System,Security Team,low,Talent Development
+SVC-015,Recruitment Portal,Infrastructure Team,high,Digital Services
+SVC-016,Performance Management System,Infrastructure Team,high,Human Capital
+SVC-017,Knowledge Management System,IT Operations,medium,Finance
+SVC-018,Finance System,IT Operations,medium,Human Capital
+SVC-019,Procurement System,Application Team,high,Digital Services
+SVC-020,Collaboration Platform,Infrastructure Team,medium,Talent Development
